@@ -13,4 +13,4 @@ This repository hosts a public copy of the assignment write-ups for this course 
 * [Epsiode 1109](./the-non-accidental-programmer.md) The non-accidental programmer
 * [Episode 1123](./dynamic-duo.md) Dynamic duo
 * [Episode 1207](./welcome-to-the-multiverse.md) Welcome to the multiverse
-* **Episode 1214** Use the force you should not
+* [Episode 1214](./use-the-force-you-should-not.md) Use the force you should not
